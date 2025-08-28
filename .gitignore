@@ -1,0 +1,55 @@
+# Ignore Terraform state files
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+
+# Ignore crash logs
+crash.log
+
+# Ignore Terraform variables files that may contain secrets
+terraform/terraform.tfvars
+
+# Ignore .terraform directory (providers, modules, cache)
+terraform/.terraform/
+
+# Ignore .terraform.lock.hcl if you want (opsional)
+terraform/.terraform.lock.hcl
+
+
+
+
+
+.aws/
+terraform\.terraform
+terraform\.terraform.lock.hcl
+
+# --- Terraform ---
+# Direktori state dan file state
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# File lock
+.terraform.lock.hcl
+
+# Folder Terraform
+.terraform/
+
+# Override files (biasanya lokal saja)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# File konfigurasi personal
+terraform.rc
+
+# --- Editor/OS related ---
+# Windows / Mac
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VSCode / JetBrains / dll
+.vscode/
+.idea/
